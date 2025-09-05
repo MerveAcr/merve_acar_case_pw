@@ -1,0 +1,24 @@
+{
+  "name": "insider-automation-tests",
+  "version": "1.0.0",
+  "description": "Playwright automation testing framework for Insider website with native reporting",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:trace": "playwright show-trace",
+    "test:samsung": "playwright test --project=samsung-galaxy-s9",
+    "install:browsers": "playwright install"
+  },
+  "keywords": ["playwright", "automation", "testing", "typescript", "pom"],
+  "author": "Automation Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
